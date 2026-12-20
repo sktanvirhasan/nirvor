@@ -40,7 +40,7 @@ export default function AdminNavbar() {
   };
 
   return (
-    <nav className="sticky top-0 z-50 w-full bg-teal-700 shadow-md border-b border-teal-600">
+    <nav className="sticky top-0 z-50 w-full bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm border-b border-slate-200/60 dark:border-zinc-800/50 transition-all">
       <div className="w-full px-4 md:px-8">
         <div className="flex h-16 items-center justify-between">
           <div
@@ -52,7 +52,7 @@ export default function AdminNavbar() {
               alt="Fixora"
               className="h-10 w-auto object-contain"
             />
-            <span className="text-3xl font-bold italic tracking-tight text-white">Fixora Admin</span>
+            <span className="text-3xl font-bold italic tracking-tight bg-gradient-to-r from-slate-900 to-slate-700 dark:from-white dark:to-slate-300 bg-clip-text text-transparent">Fixora Admin</span>
           </div>
 
           <div className="flex items-center gap-x-2 md:gap-x-4">
@@ -62,10 +62,10 @@ export default function AdminNavbar() {
               <DropdownMenuTrigger asChild>
                 <Button
                   variant="ghost"
-                  className="relative h-10 w-10 rounded-full ring-2 ring-white/20 hover:ring-white/50 transition-all ml-1"
+                  className="relative h-10 w-10 rounded-full ring-2 ring-slate-200 dark:ring-zinc-700 hover:ring-slate-400 dark:hover:ring-zinc-500 transition-all ml-1"
                 >
                   <Avatar className="h-10 w-10 cursor-pointer">
-                    <AvatarFallback className="bg-teal-800 text-white font-bold border border-teal-600 text-lg">
+                    <AvatarFallback className="bg-slate-800 text-white font-bold border border-slate-700 text-lg">
                       A
                     </AvatarFallback>
                   </Avatar>

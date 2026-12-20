@@ -94,12 +94,12 @@ export default function ResetPasswordPage() {
           <div className="flex flex-col items-center gap-2 text-center mb-6">
             <div className="flex items-center justify-center mt-2 mb-2">
               <img
-                src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/LogoLogin.webp"
-                alt="Fixora Logo"
+                src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/Nirvor_with_logo1.webp"
+                alt="Nirvor Logo"
                 className="h-16 w-auto transition-all duration-300 dark:bg-white dark:p-2 dark:rounded-xl dark:shadow-sm"
               />
             </div>
-            <h2 className="text-xl font-serif text-teal-900 dark:text-slate-300 transition-colors">Set New Password</h2>
+            <h2 className="text-xl font-serif text-blue-600 dark:text-slate-300 transition-colors">Set New Password</h2>
           </div>
 
           <Form {...passwordForm}>
@@ -167,7 +167,7 @@ export default function ResetPasswordPage() {
 
               <Button
                 type="submit"
-                className="w-full bg-teal-900 text-white hover:bg-teal-700 dark:bg-teal-700 dark:hover:bg-teal-600 font-serif text-md mt-6 transition-colors"
+                className="w-full bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 font-serif text-md mt-6 transition-colors"
                 disabled={loading}
               >
                 {loading ? "Updating..." : "Reset Password"}

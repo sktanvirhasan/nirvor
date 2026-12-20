@@ -289,7 +289,7 @@ export default function AddressBook() {
 
         <Button
           onClick={handleAddNew}
-          className="bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white rounded-xl shadow-md transition-all"
+          className="bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white rounded-xl shadow-md transition-all"
         >
           <Plus className="mr-2 h-4 w-4" /> Add New Address
         </Button>
@@ -300,7 +300,7 @@ export default function AddressBook() {
             className="w-[95vw] sm:w-full sm:max-w-4xl dark:bg-zinc-900 dark:border-zinc-800 transition-colors p-0 overflow-hidden max-h-[85dvh] sm:max-h-[90vh] flex flex-col rounded-2xl"
           >
             <DialogHeader className="px-6 pt-6 pb-4 sm:py-4 border-b dark:border-zinc-800 bg-gray-50/50 dark:bg-zinc-800/30">
-              <DialogTitle className="text-xl text-teal-900 dark:text-teal-400">
+              <DialogTitle className="text-xl text-blue-700 dark:text-blue-400">
                 {editingId ? "Edit Address" : "Add New Address"}
               </DialogTitle>
             </DialogHeader>
@@ -332,7 +332,7 @@ export default function AddressBook() {
                     <Label className="dark:text-gray-300">
                       Phone Number <span className="text-red-500">*</span>
                     </Label>
-                    <div className="flex h-11 rounded-lg border border-gray-200 dark:border-zinc-700 bg-white dark:bg-zinc-800/50 overflow-hidden focus-within:ring-2 focus-within:ring-teal-500 transition-all">
+                    <div className="flex h-11 rounded-lg border border-gray-200 dark:border-zinc-700 bg-white dark:bg-zinc-800/50 overflow-hidden focus-within:ring-2 focus-within:ring-blue-500 transition-all">
                       <div className="flex items-center justify-center px-4 bg-gray-50 dark:bg-zinc-800/80 border-r border-gray-200 dark:border-zinc-700">
                         <span className="text-gray-600 dark:text-gray-300 font-medium">+88</span>
                       </div>
@@ -463,15 +463,15 @@ export default function AddressBook() {
               </div>
 
               {userAddresses.length > 0 && !(editingId && initialFormData?.is_default) && (
-                <div className="mt-6 flex items-center gap-2 bg-teal-50 dark:bg-teal-900/10 p-3 rounded-lg border border-teal-100 dark:border-teal-900/30">
+                <div className="mt-6 flex items-center gap-2 bg-blue-50 dark:bg-blue-900/10 p-3 rounded-lg border border-blue-100 dark:border-blue-900/30">
                   <input
                     type="checkbox"
                     id="isDefault"
                     checked={formData.is_default}
                     onChange={(e) => setFormData({ ...formData, is_default: e.target.checked })}
-                    className="h-4 w-4 text-teal-600 rounded focus:ring-teal-500"
+                    className="h-4 w-4 text-blue-600 rounded focus:ring-blue-500"
                   />
-                  <Label htmlFor="isDefault" className="text-teal-800 dark:text-teal-300 cursor-pointer">
+                  <Label htmlFor="isDefault" className="text-blue-800 dark:text-blue-300 cursor-pointer">
                     Make this my default address
                   </Label>
                 </div>
@@ -489,7 +489,7 @@ export default function AddressBook() {
                 <Button
                   type="submit"
                   disabled={isSaving || !isFormValid() || !hasChanges()}
-                  className="bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white w-full sm:w-auto h-11 px-8 transition-all disabled:opacity-50 disabled:pointer-events-auto disabled:cursor-not-allowed"
+                  className="bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white w-full sm:w-auto h-11 px-8 transition-all disabled:opacity-50 disabled:pointer-events-auto disabled:cursor-not-allowed"
                 >
                   {isSaving ? (
                     <>
@@ -548,13 +548,13 @@ export default function AddressBook() {
 
       {isLoading ? (
         <div className="flex justify-center items-center py-20">
-          <Loader2 className="h-8 w-8 animate-spin text-teal-600" />
+          <Loader2 className="h-8 w-8 animate-spin text-blue-600" />
         </div>
       ) : userAddresses.length === 0 ? (
         <Card className="border-2 border-dashed border-gray-200 dark:border-zinc-800 bg-transparent shadow-none rounded-2xl">
           <CardContent className="flex flex-col items-center justify-center py-16 px-4 text-center">
-            <div className="h-20 w-20 bg-teal-50 dark:bg-teal-900/20 rounded-full flex items-center justify-center mb-4">
-              <Inbox className="h-10 w-10 text-teal-600 dark:text-teal-500" />
+            <div className="h-20 w-20 bg-blue-50 dark:bg-blue-900/20 rounded-full flex items-center justify-center mb-4">
+              <Inbox className="h-10 w-10 text-blue-600 dark:text-blue-500" />
             </div>
             <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">No Address Found</h3>
             <p className="text-gray-500 dark:text-gray-400 max-w-sm mb-6">
@@ -562,7 +562,7 @@ export default function AddressBook() {
             </p>
             <Button
               onClick={handleAddNew}
-              className="bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white shadow-md"
+              className="bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white shadow-md"
             >
               <Plus className="mr-2 h-4 w-4" /> Add Your First Address
             </Button>
@@ -573,24 +573,24 @@ export default function AddressBook() {
           {userAddresses.map((addr, index) => (
             <Card
               key={addr.address_id}
-              className={`border-2 transition-all ${addr.is_default ? "border-teal-600 bg-teal-50/10 dark:bg-teal-900/10" : "border-transparent hover:border-teal-200 dark:hover:border-teal-900/50 bg-white"} shadow-md hover:shadow-lg rounded-xl dark:bg-zinc-900 group`}
+              className={`border-2 transition-all ${addr.is_default ? "border-blue-600 bg-blue-50/10 dark:bg-blue-900/10" : "border-transparent hover:border-blue-200 dark:hover:border-blue-900/50 bg-white"} shadow-md hover:shadow-lg rounded-xl dark:bg-zinc-900 group`}
             >
               <CardContent className="p-5 sm:p-6 relative">
                 <div className="flex justify-between items-center mb-5 pb-3 border-b border-gray-100 dark:border-zinc-800">
-                  <span className="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-widest bg-teal-50 dark:bg-teal-900/30 px-3 py-1.5 rounded-md border border-teal-100 dark:border-teal-800/50">
+                  <span className="text-xs font-bold text-blue-700 dark:text-blue-400 uppercase tracking-widest bg-blue-50 dark:bg-blue-900/30 px-3 py-1.5 rounded-md border border-blue-100 dark:border-blue-800/50">
                     Address {index + 1}
                   </span>
 
                   {addr.is_default && (
-                    <span className="flex items-center text-xs font-bold text-teal-700 dark:text-teal-400 bg-teal-100 dark:bg-teal-900/30 px-2.5 py-1.5 rounded-full border border-teal-200 dark:border-teal-800">
+                    <span className="flex items-center text-xs font-bold text-blue-700 dark:text-blue-400 bg-blue-100 dark:bg-blue-900/30 px-2.5 py-1.5 rounded-full border border-blue-200 dark:border-blue-800">
                       <CheckCircle2 className="w-3.5 h-3.5 mr-1" /> Default
                     </span>
                   )}
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gray-100 dark:bg-zinc-800 rounded-full shrink-0 group-hover:bg-teal-100 dark:group-hover:bg-teal-900/30 transition-colors">
-                    <MapPin className="h-5 w-5 text-gray-600 dark:text-gray-400 group-hover:text-teal-700 dark:group-hover:text-teal-400" />
+                  <div className="p-3 bg-gray-100 dark:bg-zinc-800 rounded-full shrink-0 group-hover:bg-blue-100 dark:group-hover:bg-blue-900/30 transition-colors">
+                    <MapPin className="h-5 w-5 text-gray-600 dark:text-gray-400 group-hover:text-blue-700 dark:group-hover:text-blue-400" />
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2 mb-2">
@@ -615,7 +615,7 @@ export default function AddressBook() {
                   {!addr.is_default ? (
                     <button
                       onClick={() => setAsDefault(addr)}
-                      className="text-sm text-teal-600 dark:text-teal-400 font-semibold hover:underline"
+                      className="text-sm text-blue-600 dark:text-blue-400 font-semibold hover:underline"
                     >
                       Set as Default
                     </button>
@@ -626,7 +626,7 @@ export default function AddressBook() {
                   <div className="flex gap-2">
                     <button
                       onClick={() => handleEdit(addr)}
-                      className="text-gray-500 hover:text-teal-600 dark:hover:text-teal-400 bg-gray-50 hover:bg-teal-50 dark:bg-zinc-800 dark:hover:bg-teal-900/30 px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1.5 text-sm font-medium"
+                      className="text-gray-500 hover:text-blue-600 dark:hover:text-blue-400 bg-gray-50 hover:bg-blue-50 dark:bg-zinc-800 dark:hover:bg-blue-900/30 px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1.5 text-sm font-medium"
                     >
                       <Edit2 className="h-3.5 w-3.5" /> Edit
                     </button>

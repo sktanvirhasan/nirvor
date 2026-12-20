@@ -199,7 +199,7 @@ export default function NidVerification() {
                       NID Front <span className="text-red-500">*</span>
                     </Label>
                     <div
-                      className={`border-2 border-dashed rounded-xl p-6 flex flex-col items-center justify-center text-center cursor-pointer transition-colors h-48 relative overflow-hidden group ${nidData.frontPreview ? "border-teal-500 dark:border-teal-600 bg-teal-50/30 dark:bg-teal-900/20" : "border-gray-200 dark:border-zinc-700 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-gray-50 dark:hover:bg-zinc-800/50"}`}
+                      className={`border-2 border-dashed rounded-xl p-6 flex flex-col items-center justify-center text-center cursor-pointer transition-colors h-48 relative overflow-hidden group ${nidData.frontPreview ? "border-blue-500 dark:border-blue-600 bg-blue-50/30 dark:bg-blue-900/20" : "border-gray-200 dark:border-zinc-700 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-gray-50 dark:hover:bg-zinc-800/50"}`}
                       onClick={() => nidFrontRef.current?.click()}
                     >
                       <input
@@ -242,7 +242,7 @@ export default function NidVerification() {
                       NID Back <span className="text-red-500">*</span>
                     </Label>
                     <div
-                      className={`border-2 border-dashed rounded-xl p-6 flex flex-col items-center justify-center text-center cursor-pointer transition-colors h-48 relative overflow-hidden group ${nidData.backPreview ? "border-teal-500 dark:border-teal-600 bg-teal-50/30 dark:bg-teal-900/20" : "border-gray-200 dark:border-zinc-700 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-gray-50 dark:hover:bg-zinc-800/50"}`}
+                      className={`border-2 border-dashed rounded-xl p-6 flex flex-col items-center justify-center text-center cursor-pointer transition-colors h-48 relative overflow-hidden group ${nidData.backPreview ? "border-blue-500 dark:border-blue-600 bg-blue-50/30 dark:bg-blue-900/20" : "border-gray-200 dark:border-zinc-700 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-gray-50 dark:hover:bg-zinc-800/50"}`}
                       onClick={() => nidBackRef.current?.click()}
                     >
                       <input
@@ -293,7 +293,7 @@ export default function NidVerification() {
                   <Button
                     type="submit"
                     disabled={isNidSubmitting}
-                    className="rounded-lg bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white px-8 transition-colors"
+                    className="rounded-lg bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white px-8 transition-colors"
                   >
                     {isNidSubmitting ? (
                       <>

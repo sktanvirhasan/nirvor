@@ -254,7 +254,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
               variant="ghost"
               size="icon"
               onClick={() => setIsEditing(false)}
-              className="mr-2 -ml-3 text-gray-500 hover:text-teal-700 dark:text-gray-400 dark:hover:text-teal-400 transition-colors"
+              className="mr-2 -ml-3 text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400 transition-colors"
             >
               <ChevronLeft size={24} />
             </Button>
@@ -274,7 +274,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
                       <FormControl>
                         <Input
                           placeholder="1700000000"
-                          className="flex-1 h-11 text-base focus-visible:ring-teal-600 dark:bg-zinc-950 dark:border-zinc-800 transition-colors"
+                          className="flex-1 h-11 text-base focus-visible:ring-blue-600 dark:bg-zinc-950 dark:border-zinc-800 transition-colors"
                           disabled={isTimerLoading}
                           {...field}
                         />
@@ -286,7 +286,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
               />
               <Button
                 type="submit"
-                className="w-full bg-teal-900 text-white hover:bg-teal-700 dark:bg-teal-700 dark:hover:bg-teal-600 h-11 text-md font-medium transition-colors"
+                className="w-full bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 h-11 text-md font-medium transition-colors"
                 disabled={isTimerLoading}
               >
                 {isTimerLoading ? "Sending..." : "Receive code"}
@@ -343,14 +343,14 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
                   className="h-20 w-auto transition-all duration-300 dark:bg-white dark:p-2 dark:rounded-xl dark:shadow-sm"
                 />
               </div>
-              <h2 className="text-2xl font-bold font-serif text-teal-700 dark:text-slate-300 transition-colors">
+              <h2 className="text-2xl font-bold font-serif text-blue-600 dark:text-slate-300 transition-colors">
                 Verify your phone number
               </h2>
               <div className="mt-4 flex flex-col items-center justify-center">
                 <div className="flex items-center justify-center gap-2 bg-gray-50 dark:bg-zinc-800 px-4 py-2 rounded-full border border-gray-100 dark:border-zinc-700 transition-colors">
                   <p className="text-sm text-gray-600 dark:text-gray-300">
                     Code sent to{" "}
-                    <span className="font-semibold text-teal-900 dark:text-teal-400">{displayPhone || "..."}</span>
+                    <span className="font-semibold text-blue-600 dark:text-blue-400">{displayPhone || "..."}</span>
                   </p>
                 </div>
               </div>
@@ -369,7 +369,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
                           <InputOTPSlot
                             key={index}
                             index={index}
-                            className="h-12 w-12 border-gray-300 dark:border-zinc-700 dark:bg-zinc-950 dark:text-white focus:border-teal-600 dark:focus:border-teal-500 focus:ring-teal-600 text-lg transition-colors"
+                            className="h-12 w-12 border-gray-300 dark:border-zinc-700 dark:bg-zinc-950 dark:text-white focus:border-blue-600 dark:focus:border-blue-500 focus:ring-blue-600 text-lg transition-colors"
                           />
                         ))}
                       </InputOTPGroup>
@@ -379,7 +379,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
                   <div className="flex flex-col items-center mt-6 space-y-3 w-full">
                     {!limitError &&
                       (!isTimerLoading && timeLeft > 0 ? (
-                        <div className="flex items-center text-sm text-teal-700 dark:text-teal-400 font-medium bg-teal-50 dark:bg-teal-900/30 px-4 py-1.5 rounded-full transition-colors">
+                        <div className="flex items-center text-sm text-blue-700 dark:text-blue-400 font-medium bg-blue-50 dark:bg-blue-900/30 px-4 py-1.5 rounded-full transition-colors">
                           <Clock size={14} className="mr-2" />
                           Expires in: <span className="ml-1 font-bold">{formatTime(timeLeft)}</span>
                         </div>
@@ -397,7 +397,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
                         className={`font-semibold ml-1 transition-colors ${
                           timeLeft > 0 || !!limitError
                             ? "text-gray-400 dark:text-zinc-600 cursor-not-allowed"
-                            : "text-teal-700 hover:text-teal-900 dark:text-teal-400 dark:hover:text-teal-300 cursor-pointer"
+                            : "text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 cursor-pointer"
                         }`}
                       >
                         Resend
@@ -423,7 +423,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
                   className={`text-sm transition-all ${
                     limitError
                       ? "text-gray-400 dark:text-zinc-600 cursor-not-allowed"
-                      : "text-teal-600 hover:text-teal-800 dark:text-teal-400 dark:hover:text-teal-300 hover:underline"
+                      : "text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300 hover:underline"
                   }`}
                 >
                   Wrong number? Change phone number
@@ -433,7 +433,7 @@ export default function MobileVerification({ type, isForgotPassword = false }: M
 
             <Button
               type="submit"
-              className="w-full bg-teal-900 text-white hover:bg-teal-700 dark:bg-teal-700 dark:hover:bg-teal-600 font-serif text-lg h-12 mt-2 transition-colors"
+              className="w-full bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 font-serif text-lg h-12 mt-2 transition-colors"
               disabled={submitting || timeLeft === 0 || !!limitError}
             >
               {submitting ? "Verifying..." : "Verify & Proceed"}

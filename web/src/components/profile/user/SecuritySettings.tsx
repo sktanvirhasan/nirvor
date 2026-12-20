@@ -102,7 +102,7 @@ export default function SecuritySettings() {
               <Button
                 onClick={handleResetForm}
                 variant="outline"
-                className="border-amber-200 dark:border-amber-800/50 text-amber-700 dark:text-amber-500 hover:bg-amber-50 dark:hover:bg-amber-900/30 transition-colors h-11 px-8 rounded-lg"
+                className="border-blue-200 dark:border-blue-800/50 text-blue-700 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors h-11 px-8 rounded-lg"
               >
                 Change Password Again
               </Button>
@@ -112,9 +112,9 @@ export default function SecuritySettings() {
       ) : (
         <form onSubmit={handlePasswordSubmit}>
           <Card className="border-0 shadow-lg rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 transition-colors duration-300">
-            <CardHeader className="bg-gradient-to-r from-amber-50 to-orange-50/50 dark:from-zinc-800/80 dark:to-zinc-800/50 border-b dark:border-zinc-800 transition-colors">
+            <CardHeader className="bg-gradient-to-r from-blue-50 to-indigo-50/50 dark:from-zinc-800/80 dark:to-zinc-800/50 border-b dark:border-zinc-800 transition-colors">
               <CardTitle className="text-xl flex items-center gap-2 dark:text-gray-100">
-                <ShieldCheck className="h-5 w-5 text-amber-600 dark:text-amber-500" />
+                <ShieldCheck className="h-5 w-5 text-blue-600 dark:text-blue-400" />
                 Change Your Password
               </CardTitle>
               <CardDescription className="dark:text-gray-400">
@@ -153,7 +153,7 @@ export default function SecuritySettings() {
                       <button
                         type="button"
                         onClick={() => setShowOldPass(!showOldPass)}
-                        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-amber-600 dark:hover:text-amber-500"
+                        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-blue-600 dark:hover:text-blue-400"
                       >
                         {showOldPass ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                       </button>
@@ -182,7 +182,7 @@ export default function SecuritySettings() {
                       <button
                         type="button"
                         onClick={() => setShowNewPass(!showNewPass)}
-                        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-amber-600 dark:hover:text-amber-500"
+                        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-blue-600 dark:hover:text-blue-400"
                       >
                         {showNewPass ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                       </button>
@@ -211,7 +211,7 @@ export default function SecuritySettings() {
                       <button
                         type="button"
                         onClick={() => setShowConfirmPass(!showConfirmPass)}
-                        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-amber-600 dark:hover:text-amber-500"
+                        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-blue-600 dark:hover:text-blue-400"
                       >
                         {showConfirmPass ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                       </button>
@@ -227,7 +227,7 @@ export default function SecuritySettings() {
             <Button
               type="submit"
               disabled={isPasswordSaving || !isFormValid()}
-              className="rounded-lg px-8 h-11 transition-all bg-amber-600 hover:bg-amber-700 dark:bg-amber-700 dark:hover:bg-amber-600 text-white disabled:opacity-50 disabled:pointer-events-auto disabled:cursor-not-allowed"
+              className="rounded-lg px-8 h-11 transition-all bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white disabled:opacity-50 disabled:pointer-events-auto disabled:cursor-not-allowed"
             >
               {isPasswordSaving ? (
                 <>

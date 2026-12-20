@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAccountStore } from "@/store/AccountStore";
 import { useJobStore } from "@/store/JobStore";
@@ -205,7 +205,7 @@ const ActiveJobCard = ({ item, index, variant, cancellingId, onCancelClick }: an
                   )}
                 </div>
 
-                <div className="flex items-center bg-slate-50 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-700 rounded-xl overflow-hidden px-3 h-10 shadow-sm transition-all focus-within:ring-2 focus-within:ring-teal-500/20 focus-within:border-teal-500 w-full sm:w-auto">
+                <div className="flex items-center bg-slate-50 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-700 rounded-xl overflow-hidden px-3 h-10 shadow-sm transition-all focus-within:ring-2 focus-within:ring-blue-500/20 focus-within:border-blue-500 w-full sm:w-auto">
                   <span className="text-slate-400 font-semibold text-sm mr-1">à§³</span>
                   <input
                     type="number"

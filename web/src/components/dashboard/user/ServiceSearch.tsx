@@ -86,17 +86,17 @@ export default function ServiceSearch({
   return (
     <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
       <DialogContent className="fixed top-4 left-[50%] translate-x-[-50%] translate-y-0 sm:top-10 w-[95vw] sm:w-full sm:max-w-[800px] rounded-[24px] border-0 p-0 overflow-hidden bg-white dark:bg-zinc-900 shadow-2xl animate-in slide-in-from-top-10 duration-300 max-h-[85dvh] sm:max-h-[90vh] flex flex-col">
-        <DialogHeader className="bg-gradient-to-r from-teal-900 to-teal-800 dark:from-teal-950 dark:to-teal-900 p-6 text-white relative">
+        <DialogHeader className="bg-gradient-to-r from-slate-900 to-[#0f172a] dark:from-slate-900 dark:to-zinc-950 p-6 text-white relative">
           <Wrench className="absolute right-6 top-6 opacity-10 rotate-12" size={80} />
           <div className="flex items-center gap-3 relative z-10">
             <div className="p-2 bg-white/10 rounded-lg backdrop-blur-sm">
-              <Navigation size={24} className="text-teal-100 dark:text-teal-200" />
+              <Navigation size={24} className="text-blue-300 dark:text-blue-300" />
             </div>
             <div className="text-left">
               <DialogTitle className="text-xl sm:text-2xl font-bold tracking-tight text-white">
                 Book {serviceName}
               </DialogTitle>
-              <p className="text-teal-100/80 dark:text-teal-200/80 text-xs sm:text-sm">
+              <p className="text-slate-300 dark:text-slate-400 text-xs sm:text-sm">
                 Fill in the details to find nearby providers
               </p>
             </div>
@@ -111,7 +111,7 @@ export default function ServiceSearch({
               </Label>
               <Textarea
                 placeholder="Briefly describe what's wrong..."
-                className="rounded-xl border-gray-200 dark:border-zinc-800 focus-visible:ring-teal-900 dark:focus-visible:ring-teal-700 min-h-[120px] flex-1 bg-gray-50/50 dark:bg-zinc-950/50 dark:text-gray-100 dark:placeholder:text-zinc-500 resize-none"
+                className="rounded-xl border-gray-200 dark:border-zinc-800 focus-visible:ring-blue-600 dark:focus-visible:ring-blue-500 min-h-[120px] flex-1 bg-gray-50/50 dark:bg-zinc-950/50 dark:text-gray-100 dark:placeholder:text-zinc-500 resize-none"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
               />
@@ -129,15 +129,15 @@ export default function ServiceSearch({
                 <Input
                   type="number"
                   placeholder="e.g. 500"
-                  className="pl-10 rounded-xl border-gray-200 dark:border-zinc-800 focus-visible:ring-teal-900 dark:focus-visible:ring-teal-700 h-12 bg-gray-50/50 dark:bg-zinc-950/50 dark:text-gray-100 dark:placeholder:text-zinc-500 font-medium text-lg"
+                  className="pl-10 rounded-xl border-gray-200 dark:border-zinc-800 focus-visible:ring-blue-600 dark:focus-visible:ring-blue-500 h-12 bg-gray-50/50 dark:bg-zinc-950/50 dark:text-gray-100 dark:placeholder:text-zinc-500 font-medium text-lg"
                   value={offerPrice}
                   onChange={(e) => setOfferPrice(e.target.value)}
                   min="1"
                 />
               </div>
-              <div className="flex gap-2 items-start mt-2 p-3 bg-teal-50 dark:bg-teal-950/30 rounded-xl border border-teal-100 dark:border-teal-900/50">
-                <Info size={14} className="text-teal-600 dark:text-teal-400 mt-0.5 shrink-0" />
-                <p className="text-[11px] leading-tight text-teal-700 dark:text-teal-400 font-medium">
+              <div className="flex gap-2 items-start mt-2 p-3 bg-blue-50 dark:bg-blue-950/30 rounded-xl border border-blue-100 dark:border-blue-900/50">
+                <Info size={14} className="text-blue-600 dark:text-blue-400 mt-0.5 shrink-0" />
+                <p className="text-[11px] leading-tight text-blue-700 dark:text-blue-400 font-medium">
                   A fair price attracts better and faster service providers.
                 </p>
               </div>
@@ -146,7 +146,7 @@ export default function ServiceSearch({
 
           <div className="space-y-4">
             <Label className="text-gray-700 dark:text-gray-200 font-bold flex items-center gap-2">
-              <MapPin size={18} className="text-teal-700 dark:text-teal-500" /> Select Service Address{" "}
+              <MapPin size={18} className="text-blue-600 dark:text-blue-400" /> Select Service Address{" "}
               <span className="text-red-500">*</span>
             </Label>
 
@@ -171,19 +171,19 @@ export default function ServiceSearch({
                     onClick={() => setSelectedAddressId(addr.address_id)}
                     className={`relative p-4 rounded-2xl border-2 transition-all cursor-pointer group ${
                       selectedAddressId === addr.address_id
-                        ? "border-teal-900 dark:border-teal-700 bg-teal-50/30 dark:bg-teal-950/20 shadow-md"
+                        ? "border-blue-600 dark:border-blue-500 bg-blue-50/40 dark:bg-blue-950/20 shadow-md"
                         : "border-gray-100 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-gray-200 dark:hover:border-zinc-700"
                     }`}
                   >
                     <div className="flex justify-between items-start">
                       <div className="space-y-1 pr-6">
-                        <p className="text-[10px] font-bold text-teal-600/70 dark:text-teal-400/70 uppercase tracking-widest mb-1">
+                        <p className="text-[10px] font-bold text-blue-600/80 dark:text-blue-400/80 uppercase tracking-widest mb-1">
                           Address {index + 1}
                         </p>
                         <p className="font-bold text-gray-900 dark:text-gray-100 text-sm flex flex-wrap items-center gap-2">
                           {addr.full_name}
                           {addr.is_default && (
-                            <span className="text-[10px] bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300 px-2 py-0.5 rounded-full uppercase tracking-wider shrink-0">
+                            <span className="text-[10px] bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-2 py-0.5 rounded-full uppercase tracking-wider shrink-0">
                               Default
                             </span>
                           )}
@@ -196,7 +196,7 @@ export default function ServiceSearch({
                       {selectedAddressId === addr.address_id && (
                         <CheckCircle2
                           size={20}
-                          className="text-teal-700 dark:text-teal-500 animate-in zoom-in duration-300 absolute right-4 top-4"
+                          className="text-blue-600 dark:text-blue-400 animate-in zoom-in duration-300 absolute right-4 top-4"
                         />
                       )}
                     </div>
@@ -214,7 +214,7 @@ export default function ServiceSearch({
             )}
             <Button
               onClick={handleSubmit}
-              className="w-full bg-teal-900 dark:bg-teal-800 hover:bg-teal-800 dark:hover:bg-teal-700 text-white h-12 sm:h-14 rounded-xl sm:rounded-2xl text-base sm:text-lg font-bold shadow-lg shadow-teal-900/10 dark:shadow-teal-900/20 transition-all hover:scale-[1.01] active:scale-[0.99] disabled:dark:bg-zinc-800 disabled:dark:text-zinc-500 disabled:opacity-70 disabled:cursor-not-allowed"
+              className="w-full bg-blue-600 dark:bg-blue-600 hover:bg-blue-700 dark:hover:bg-blue-500 text-white h-12 sm:h-14 rounded-xl sm:rounded-2xl text-base sm:text-lg font-bold shadow-lg shadow-blue-600/10 dark:shadow-blue-600/20 transition-all hover:scale-[1.01] active:scale-[0.99] disabled:dark:bg-zinc-800 disabled:dark:text-zinc-500 disabled:opacity-70 disabled:cursor-not-allowed"
               disabled={!isFormValid || isLoading}
             >
               {isLoading ? "Searching..." : "Continue"}

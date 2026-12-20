@@ -161,7 +161,7 @@ export default function ServiceProviderAddressBook() {
   if (isLoading && !spAddress) {
     return (
       <div className="flex justify-center items-center py-20 animate-in fade-in duration-300">
-        <Loader2 className="h-8 w-8 animate-spin text-teal-600" />
+        <Loader2 className="h-8 w-8 animate-spin text-blue-600" />
       </div>
     );
   }
@@ -179,9 +179,9 @@ export default function ServiceProviderAddressBook() {
 
       <form onSubmit={handleSubmit}>
         <Card className="border-0 shadow-lg rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 transition-colors duration-300">
-          <CardHeader className="bg-gradient-to-r from-teal-50 to-emerald-50/50 dark:from-teal-950/30 dark:to-emerald-950/30 border-b dark:border-zinc-800 transition-colors">
+          <CardHeader className="bg-gradient-to-r from-blue-50 to-indigo-50/50 dark:from-zinc-800/80 dark:to-zinc-800/50 border-b dark:border-zinc-800 transition-colors">
             <CardTitle className="text-xl flex items-center gap-2 dark:text-white">
-              <MapPin className="h-5 w-5 text-teal-600 dark:text-teal-400" />
+              <MapPin className="h-5 w-5 text-blue-600 dark:text-blue-400" />
               Location Details
             </CardTitle>
             <CardDescription className="dark:text-gray-400">
@@ -277,7 +277,7 @@ export default function ServiceProviderAddressBook() {
           <Button
             type="submit"
             disabled={isSaving || !isFormValid()}
-            className="rounded-lg px-8 h-11 transition-all bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white disabled:opacity-50 disabled:pointer-events-auto disabled:cursor-not-allowed"
+            className="rounded-lg px-8 h-11 transition-all bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white disabled:opacity-50 disabled:pointer-events-auto disabled:cursor-not-allowed"
           >
             {isSaving ? (
               <>

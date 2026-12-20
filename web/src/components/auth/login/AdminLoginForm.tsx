@@ -106,7 +106,7 @@ export function AdminLoginForm() {
                 <Field className="mt-4">
                   <Button
                     type="submit"
-                    className="bg-teal-900 text-white hover:bg-teal-700 dark:bg-teal-700 dark:hover:bg-teal-600 font-serif text-md w-full transition-colors"
+                    className="bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 font-serif text-md w-full transition-colors"
                     disabled={loading}
                   >
                     {loading ? "Logging in..." : "Log In"}

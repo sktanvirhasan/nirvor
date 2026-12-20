@@ -303,9 +303,9 @@ export default function UserUpdateProfile() {
 
         <form onSubmit={handleProfileSubmit}>
           <Card className="border-0 shadow-lg rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 transition-colors duration-300">
-            <CardHeader className="bg-gradient-to-r from-teal-50 to-emerald-50/50 dark:from-teal-950/30 dark:to-emerald-950/30 border-b dark:border-zinc-800 transition-colors">
+            <CardHeader className="bg-gradient-to-r from-blue-50 to-indigo-50/50 dark:from-zinc-800/80 dark:to-zinc-800/50 border-b dark:border-zinc-800 transition-colors">
               <CardTitle className="text-xl flex items-center gap-2 dark:text-white">
-                <User className="h-5 w-5 text-teal-600 dark:text-teal-400" />
+                <User className="h-5 w-5 text-blue-600 dark:text-blue-400" />
                 Personal Information
               </CardTitle>
               <CardDescription className="dark:text-gray-400">Update your basic personal details</CardDescription>
@@ -369,7 +369,7 @@ export default function UserUpdateProfile() {
                     type="button"
                     onClick={() => setIsPhoneModalOpen(true)}
                     variant="outline"
-                    className="h-11 px-4 rounded-lg w-full sm:w-auto shrink-0 border-teal-200 dark:border-teal-800 text-teal-700 dark:text-slate-300 hover:bg-teal-50 dark:hover:bg-teal-900/30 transition-colors"
+                    className="h-11 px-4 rounded-lg w-full sm:w-auto shrink-0 border-blue-200 dark:border-blue-800 text-blue-700 dark:text-slate-300 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors"
                   >
                     Change Phone Number
                   </Button>
@@ -382,7 +382,7 @@ export default function UserUpdateProfile() {
             <Button
               type="submit"
               disabled={isProfileSaving}
-              className="rounded-lg bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white px-8 transition-colors"
+              className="rounded-lg bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white px-8 transition-colors"
             >
               {isProfileSaving ? (
                 <>
@@ -404,7 +404,7 @@ export default function UserUpdateProfile() {
         >
           <DialogContent className="sm:max-w-md dark:bg-zinc-900 dark:border-zinc-800 transition-colors">
             <DialogHeader>
-              <DialogTitle className="text-teal-900 dark:text-teal-400 flex items-center gap-2 transition-colors">
+              <DialogTitle className="text-blue-700 dark:text-blue-400 flex items-center gap-2 transition-colors">
                 <Smartphone className="h-5 w-5" />
                 {phoneModalStep === 1 ? "Enter New Phone Number" : "Enter OTP and Change Phone"}
               </DialogTitle>
@@ -427,7 +427,7 @@ export default function UserUpdateProfile() {
                   <Label htmlFor="newPhoneNumber" className="dark:text-gray-300 transition-colors">
                     New Phone Number
                   </Label>
-                  <div className="flex h-11 rounded-lg border border-gray-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 overflow-hidden focus-within:ring-2 focus-within:ring-teal-500 transition-colors">
+                  <div className="flex h-11 rounded-lg border border-gray-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 overflow-hidden focus-within:ring-2 focus-within:ring-blue-500 transition-colors">
                     <div className="flex items-center justify-center bg-gray-50 dark:bg-zinc-800 px-4 border-r border-gray-300 dark:border-zinc-700 text-gray-600 dark:text-gray-300 font-medium transition-colors">
                       +88
                     </div>
@@ -448,7 +448,7 @@ export default function UserUpdateProfile() {
                 <Button
                   onClick={handleSendOtpForPhoneChange}
                   disabled={phoneChangeLoading || !newPhoneNumber}
-                  className="w-full bg-teal-700 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white transition-colors"
+                  className="w-full bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white transition-colors"
                 >
                   {phoneChangeLoading ? (
                     <>
@@ -472,14 +472,14 @@ export default function UserUpdateProfile() {
                       value={digit}
                       onChange={(e) => handleOtpChange(index, e.target.value)}
                       onKeyDown={(e) => handleOtpKeyDown(index, e)}
-                      className="w-12 h-12 text-center text-xl font-bold border-2 border-gray-300 dark:border-zinc-600 dark:bg-zinc-800 dark:text-white rounded-lg focus:border-teal-500 dark:focus:border-teal-400 focus:ring-2 focus:ring-teal-200 dark:focus:ring-teal-900 outline-none transition-all"
+                      className="w-12 h-12 text-center text-xl font-bold border-2 border-gray-300 dark:border-zinc-600 dark:bg-zinc-800 dark:text-white rounded-lg focus:border-blue-500 dark:focus:border-blue-400 focus:ring-2 focus:ring-blue-200 dark:focus:ring-blue-900 outline-none transition-all"
                     />
                   ))}
                 </div>
                 <div className="flex items-center justify-center mb-4">
                   {otpTimer > 0 ? (
                     <p className="text-sm font-medium text-gray-500 dark:text-gray-400 transition-colors">
-                      Resend in <span className="text-teal-600 dark:text-teal-400">{formatTime(otpTimer)}</span>
+                      Resend in <span className="text-blue-600 dark:text-blue-400">{formatTime(otpTimer)}</span>
                     </p>
                   ) : (
                     <button
@@ -495,7 +495,7 @@ export default function UserUpdateProfile() {
                 <Button
                   onClick={handleVerifyAndChangePhone}
                   disabled={phoneChangeLoading || otpValues.join("").length < 4}
-                  className="w-full bg-teal-700 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white transition-colors"
+                  className="w-full bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white transition-colors"
                 >
                   {phoneChangeLoading ? (
                     <>
@@ -514,12 +514,12 @@ export default function UserUpdateProfile() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-teal-50/30 dark:from-zinc-950 dark:to-zinc-950 font-sans relative transition-colors duration-300">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50/30 dark:from-[#0a0a0f] dark:to-zinc-950 font-sans relative transition-colors duration-300">
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
         <div className="absolute -right-20 -bottom-20 opacity-[0.08] dark:opacity-5">
-          <Wrench className="h-[600px] w-[600px] text-teal-900 dark:text-teal-500 rotate-[-15deg]" strokeWidth={1} />
+          <Wrench className="h-[600px] w-[600px] text-blue-900 dark:text-blue-500 rotate-[-15deg]" strokeWidth={1} />
         </div>
-        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_20%,rgba(20,184,166,0.03)_0%,transparent_50%)] dark:bg-[radial-gradient(circle_at_30%_20%,rgba(20,184,166,0.02)_0%,transparent_50%)]" />
+        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_20%,rgba(37,99,235,0.03)_0%,transparent_50%)] dark:bg-[radial-gradient(circle_at_30%_20%,rgba(37,99,235,0.02)_0%,transparent_50%)]" />
       </div>
 
       <div className="container mx-auto px-4 py-8 relative z-10">
@@ -531,14 +531,14 @@ export default function UserUpdateProfile() {
                   <div className="relative group">
                     <Avatar className="h-28 w-28 border-4 border-white dark:border-zinc-800 shadow-xl cursor-pointer group-hover:opacity-90 transition-all">
                       <AvatarImage src={profileImage || ""} />
-                      <AvatarFallback className="text-3xl bg-teal-900 dark:bg-teal-700 text-white font-bold transition-colors">
+                      <AvatarFallback className="text-3xl bg-blue-600 dark:bg-blue-600 text-white font-bold transition-colors">
                         {formData.name ? formData.name.charAt(0).toUpperCase() : "U"}
                       </AvatarFallback>
                     </Avatar>
                     <button
                       type="button"
                       onClick={handleImageClick}
-                      className="absolute bottom-1 right-1 bg-teal-900 hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600 text-white p-2.5 rounded-full shadow-lg border-4 border-white dark:border-zinc-800 transition-all hover:scale-110"
+                      className="absolute bottom-1 right-1 bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white p-2.5 rounded-full shadow-lg border-4 border-white dark:border-zinc-800 transition-all hover:scale-110"
                     >
                       <Camera className="h-4 w-4" />
                     </button>
@@ -566,8 +566,8 @@ export default function UserUpdateProfile() {
                       onClick={() => handleMenuClick(item)}
                       className={`w-full justify-start h-11 px-4 rounded-xl transition-all ${
                         activeMenu === item.id
-                          ? "bg-teal-900 text-white shadow-md hover:bg-teal-800 dark:bg-teal-700 dark:hover:bg-teal-600"
-                          : "text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-zinc-800 hover:text-teal-700 dark:hover:text-teal-400"
+                          ? "bg-blue-600 text-white shadow-md hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500"
+                          : "text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-zinc-800 hover:text-blue-600 dark:hover:text-blue-400"
                       }`}
                     >
                       <item.icon

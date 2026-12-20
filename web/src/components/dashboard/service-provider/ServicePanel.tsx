@@ -211,7 +211,7 @@ export default function MyServicePanel({ disabled = false }: MyServicePanelProps
         <div className="p-8 space-y-6 flex-1 overflow-y-auto scrollbar-hide relative pb-10">
           {isFetching ? (
             <div className="flex flex-col items-center justify-center py-10 space-y-4">
-              <Loader2 className="h-8 w-8 text-teal-600 animate-spin" />
+              <Loader2 className="h-8 w-8 text-blue-600 animate-spin" />
               <p className="text-sm text-gray-500 font-medium">Loading settings...</p>
             </div>
           ) : (
@@ -261,7 +261,7 @@ export default function MyServicePanel({ disabled = false }: MyServicePanelProps
                   value={minCharge}
                   onChange={(e) => setMinCharge(e.target.value)}
                   placeholder="e.g. 100"
-                  className="h-11 rounded-xl bg-gray-50/50 dark:bg-zinc-900 border-gray-200 dark:border-zinc-700 focus-visible:ring-teal-900 placeholder:text-gray-400 dark:placeholder:text-zinc-500"
+                  className="h-11 rounded-xl bg-gray-50/50 dark:bg-zinc-900 border-gray-200 dark:border-zinc-700 focus-visible:ring-blue-600 placeholder:text-gray-400 dark:placeholder:text-zinc-500"
                 />
               </div>
 
@@ -278,7 +278,7 @@ export default function MyServicePanel({ disabled = false }: MyServicePanelProps
                   onChange={(e) => setDescription(e.target.value)}
                   rows={4}
                   placeholder="Professional technician with 5+ years of experience. Expert in my field."
-                  className="resize-none rounded-xl bg-gray-50/50 dark:bg-zinc-900 border-gray-200 dark:border-zinc-700 focus-visible:ring-teal-900 placeholder:text-gray-400 dark:placeholder:text-zinc-500"
+                  className="resize-none rounded-xl bg-gray-50/50 dark:bg-zinc-900 border-gray-200 dark:border-zinc-700 focus-visible:ring-blue-600 placeholder:text-gray-400 dark:placeholder:text-zinc-500"
                 />
               </div>
 

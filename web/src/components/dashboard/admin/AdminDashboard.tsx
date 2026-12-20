@@ -151,16 +151,16 @@ export default function AdminDashboard() {
 
                 <button
                   onClick={() => setNidStatus("accepted")}
-                  className={`flex flex-col items-center justify-center p-5 rounded-2xl border transition-all duration-200 ${nidStatus === "accepted" ? "bg-teal-50 dark:bg-teal-900/20 border-teal-400 dark:border-teal-500 shadow-md shadow-teal-500/10" : "bg-white dark:bg-zinc-900 border-slate-200 dark:border-zinc-800 hover:border-teal-300 dark:hover:border-teal-700/50"}`}
+                  className={`flex flex-col items-center justify-center p-5 rounded-2xl border transition-all duration-200 ${nidStatus === "accepted" ? "bg-emerald-50 dark:bg-emerald-900/20 border-emerald-400 dark:border-emerald-500 shadow-md shadow-emerald-500/10" : "bg-white dark:bg-zinc-900 border-slate-200 dark:border-zinc-800 hover:border-emerald-300 dark:hover:border-emerald-700/50"}`}
                 >
                   <div
-                    className={`flex items-center gap-2 mb-2 ${nidStatus === "accepted" ? "text-teal-600 dark:text-teal-400" : "text-slate-500 dark:text-zinc-400"}`}
+                    className={`flex items-center gap-2 mb-2 ${nidStatus === "accepted" ? "text-emerald-600 dark:text-emerald-400" : "text-slate-500 dark:text-zinc-400"}`}
                   >
                     <CheckCircle2 size={20} />
                     <span className="font-semibold text-sm">Accepted</span>
                   </div>
                   <h3
-                    className={`text-4xl font-bold ${nidStatus === "accepted" ? "text-teal-600 dark:text-teal-400" : "text-slate-800 dark:text-white"}`}
+                    className={`text-4xl font-bold ${nidStatus === "accepted" ? "text-emerald-600 dark:text-emerald-400" : "text-slate-800 dark:text-white"}`}
                   >
                     {counts.accepted}
                   </h3>
@@ -227,7 +227,7 @@ export default function AdminDashboard() {
                               <button
                                 onClick={() => handleUpdateStatus(provider.provider_id, NIDStatus.ACCEPTED)}
                                 disabled={isUpdating}
-                                className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold bg-teal-100 dark:bg-teal-900/40 text-teal-700 dark:text-teal-400 hover:bg-teal-200 dark:hover:bg-teal-900/60 rounded-md transition-colors border border-transparent dark:border-teal-900/30 disabled:opacity-50"
+                                className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-200 dark:hover:bg-emerald-900/60 rounded-md transition-colors border border-transparent dark:border-emerald-900/30 disabled:opacity-50"
                               >
                                 <CheckCircle2 size={14} /> Accept
                               </button>
@@ -259,12 +259,12 @@ export default function AdminDashboard() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
             <section className="lg:col-span-2 space-y-4">
               <h2 className="text-lg font-bold text-slate-800 dark:text-zinc-200 flex items-center gap-2">
-                <TrendingUp size={20} className="text-teal-600 dark:text-teal-400" />
+                <TrendingUp size={20} className="text-blue-600 dark:text-blue-400" />
                 System Overview
               </h2>
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-white dark:bg-zinc-950 p-5 rounded-2xl border border-slate-200/60 dark:border-zinc-800/80 shadow-sm flex items-center gap-4">
-                  <div className="p-3 bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 rounded-xl border border-teal-200/30 dark:border-teal-900/20">
+                  <div className="p-3 bg-indigo-100 dark:bg-indigo-900/40 text-indigo-600 dark:text-indigo-400 rounded-xl border border-indigo-200/30 dark:border-indigo-900/20">
                     <Users size={24} />
                   </div>
                   <div>
@@ -304,7 +304,7 @@ export default function AdminDashboard() {
 
             <section className="space-y-4">
               <h2 className="text-lg font-bold text-slate-800 dark:text-zinc-200 flex items-center gap-2">
-                <Clock size={20} className="text-teal-600 dark:text-teal-400" />
+                <Clock size={20} className="text-blue-600 dark:text-blue-400" />
                 Recent Activities
               </h2>
               <div className="bg-white dark:bg-zinc-950 p-6 rounded-2xl border border-slate-200/60 dark:border-zinc-800/80 shadow-sm h-[265px] overflow-y-auto">
@@ -324,7 +324,7 @@ export default function AdminDashboard() {
                     </p>
                   </div>
                   <div className="relative">
-                    <div className="absolute -left-[35px] top-0 flex items-center justify-center w-7 h-7 rounded-full bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 ring-4 ring-white dark:ring-zinc-950 z-10 border border-teal-200/30 dark:border-teal-900/20">
+                    <div className="absolute -left-[35px] top-0 flex items-center justify-center w-7 h-7 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 ring-4 ring-white dark:ring-zinc-950 z-10 border border-emerald-200/30 dark:border-emerald-900/20">
                       <Wrench size={15} />
                     </div>
                     <div className="flex items-center justify-between mb-1">
@@ -364,7 +364,7 @@ export default function AdminDashboard() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <h4 className="text-sm font-semibold text-slate-700 dark:text-zinc-300 mb-3 flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-teal-500" /> NID Front Side
+                    <CheckCircle2 size={16} className="text-blue-500" /> NID Front Side
                   </h4>
                   <div className="rounded-xl overflow-hidden border border-slate-200 dark:border-zinc-800 shadow-sm bg-slate-200 dark:bg-zinc-900 flex items-center justify-center p-2">
                     <img
@@ -377,7 +377,7 @@ export default function AdminDashboard() {
 
                 <div>
                   <h4 className="text-sm font-semibold text-slate-700 dark:text-zinc-300 mb-3 flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-teal-500" /> NID Back Side
+                    <CheckCircle2 size={16} className="text-blue-500" /> NID Back Side
                   </h4>
                   <div className="rounded-xl overflow-hidden border border-slate-200 dark:border-zinc-800 shadow-sm bg-slate-200 dark:bg-zinc-900 flex items-center justify-center p-2">
                     <img

@@ -218,7 +218,7 @@ export default function FindProviders() {
                   <Marker key={provider.provider_id} position={[displayLat, displayLng]} icon={providerIcon}>
                     <Popup>
                       <div className="font-bold text-sm">{provider.name}</div>
-                      <div className="text-xs text-teal-600 font-bold mt-1">
+                      <div className="text-xs text-blue-600 font-bold mt-1">
                         Charge: ৳{provider.min_charge > 0 ? provider.min_charge : "Negotiable"}
                       </div>
                     </Popup>
@@ -234,7 +234,7 @@ export default function FindProviders() {
               Available {jobData.serviceName} near you
             </h2>
             {!isLoading && (
-              <span className="shrink-0 bg-teal-50 text-teal-700 border border-teal-100 dark:border-teal-500/20 dark:bg-teal-500/10 dark:text-teal-400 text-xs font-bold px-2.5 py-1 rounded-full flex items-center gap-1">
+              <span className="shrink-0 bg-blue-50 text-blue-700 border border-blue-100 dark:border-blue-500/20 dark:bg-blue-500/10 dark:text-blue-400 text-xs font-bold px-2.5 py-1 rounded-full flex items-center gap-1">
                 <Zap size={12} className="fill-current" />
                 {providers.length} Found
               </span>
@@ -290,7 +290,7 @@ export default function FindProviders() {
                             <User size={28} className="text-slate-300 dark:text-zinc-700" />
                           )}
                           <div className="absolute top-1.5 right-1.5 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md rounded-full p-1 shadow-sm border border-slate-100 dark:border-zinc-700">
-                            <ShieldCheck size={14} className="text-teal-500" />
+                            <ShieldCheck size={14} className="text-blue-500" />
                           </div>
                         </div>
 
@@ -310,11 +310,11 @@ export default function FindProviders() {
                               </div>
                             </div>
 
-                            <div className="shrink-0 bg-teal-50 dark:bg-teal-500/10 px-3 py-1.5 rounded-xl border border-teal-100 dark:border-teal-500/20 text-right">
-                              <span className="block text-[9px] sm:text-[10px] text-teal-600 dark:text-teal-400 font-bold uppercase tracking-wider mb-0.5">
+                            <div className="shrink-0 bg-blue-50 dark:bg-blue-500/10 px-3 py-1.5 rounded-xl border border-blue-100 dark:border-blue-500/20 text-right">
+                              <span className="block text-[9px] sm:text-[10px] text-blue-600 dark:text-blue-400 font-bold uppercase tracking-wider mb-0.5">
                                 Min. Charge
                               </span>
-                              <span className="font-extrabold text-sm sm:text-base text-teal-800 dark:text-teal-300">
+                              <span className="font-extrabold text-sm sm:text-base text-blue-800 dark:text-blue-300">
                                 {provider.min_charge > 0 ? `৳${provider.min_charge}` : "Negotiable"}
                               </span>
                             </div>
@@ -328,7 +328,7 @@ export default function FindProviders() {
                           <div className="mt-auto pt-2 flex justify-end">
                             <Button
                               size="sm"
-                              className="bg-teal-600 hover:bg-teal-700 text-white rounded-lg shadow-sm px-4 h-8 text-xs font-semibold disabled:opacity-60"
+                              className="bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-sm px-4 h-8 text-xs font-semibold disabled:opacity-60"
                               onClick={() => handleBookExpert(pid)}
                               disabled={disabled}
                             >

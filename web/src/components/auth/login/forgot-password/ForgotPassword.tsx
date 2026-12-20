@@ -65,12 +65,12 @@ export default function ForgotPasswordPage() {
           <div className="flex flex-col items-center gap-2 text-center mb-6">
             <div className="flex items-center justify-center mt-2 mb-2">
               <img
-                src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/LogoLogin.webp"
-                alt="Fixora Logo"
+                src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/Nirvor_with_logo1.webp"
+                alt="Nirvor Logo"
                 className="h-16 w-auto transition-all duration-300 dark:bg-white dark:p-2 dark:rounded-xl dark:shadow-sm"
               />
             </div>
-            <h2 className="text-xl font-serif text-teal-900 dark:text-slate-300 transition-colors">Reset Password</h2>
+            <h2 className="text-xl font-serif text-blue-600 dark:text-slate-300 transition-colors">Reset Password</h2>
             <p className="text-muted-foreground text-sm font-serif">Select account type and enter your phone number.</p>
           </div>
 
@@ -83,7 +83,7 @@ export default function ForgotPasswordPage() {
                     onClick={() => setRole(Role.USER)}
                     className={`flex items-center justify-center gap-2 py-2 text-sm font-medium rounded-md transition-all duration-200 ${
                       role === Role.USER
-                        ? "bg-white dark:bg-zinc-950 text-teal-900 dark:text-teal-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
+                        ? "bg-white dark:bg-zinc-950 text-blue-600 dark:text-blue-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
                         : "text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200"
                     }`}
                   >
@@ -94,7 +94,7 @@ export default function ForgotPasswordPage() {
                     onClick={() => setRole(Role.SERVICE_PROVIDER)}
                     className={`flex items-center justify-center gap-2 py-2 text-sm font-medium rounded-md transition-all duration-200 ${
                       role === Role.SERVICE_PROVIDER
-                        ? "bg-white dark:bg-zinc-950 text-teal-900 dark:text-teal-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
+                        ? "bg-white dark:bg-zinc-950 text-blue-600 dark:text-blue-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
                         : "text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200"
                     }`}
                   >
@@ -132,7 +132,7 @@ export default function ForgotPasswordPage() {
 
               <Button
                 type="submit"
-                className="w-full bg-teal-900 text-white hover:bg-teal-700 dark:bg-teal-700 dark:hover:bg-teal-600 font-serif text-md mt-6 transition-colors"
+                className="w-full bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 font-serif text-md mt-6 transition-colors"
                 disabled={loading}
               >
                 {loading ? "Sending..." : "Send OTP"}
@@ -142,7 +142,7 @@ export default function ForgotPasswordPage() {
                 <Button
                   type="button"
                   variant="link"
-                  className="text-teal-900 hover:text-teal-700 dark:text-teal-400 dark:hover:text-teal-300 text-sm font-serif p-0 transition-colors"
+                  className="text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 text-sm font-serif p-0 transition-colors"
                   onClick={() => navigate("/login")}
                 >
                   Back to Login

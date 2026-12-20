@@ -22,7 +22,7 @@ const TermsAndConditions: React.FC = () => {
           </p>
 
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-teal-600 dark:text-teal-500">
+            <h2 className="text-lg font-semibold text-blue-600 dark:text-blue-400">
               1. Eligibility and Registration Requirements
             </h2>
             <p>
@@ -53,7 +53,7 @@ const TermsAndConditions: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-teal-600 dark:text-teal-500">
+            <h2 className="text-lg font-semibold text-blue-600 dark:text-blue-400">
               2. Service Quality and Professionalism
             </h2>
             <ul className="list-disc pl-5 space-y-2 text-justify">
@@ -73,7 +73,7 @@ const TermsAndConditions: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-teal-600 dark:text-teal-500">3. Platform Commission and Fees</h2>
+            <h2 className="text-lg font-semibold text-blue-600 dark:text-blue-400">3. Platform Commission and Fees</h2>
             <p className="text-justify">
               Fixora operates on a percentage-based commission system. A standard platform fee (ranging from 10% to 15%)
               will be automatically deducted upon the successful completion and payment of every individual service
@@ -83,7 +83,7 @@ const TermsAndConditions: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-teal-600 dark:text-teal-500">
+            <h2 className="text-lg font-semibold text-blue-600 dark:text-blue-400">
               4. Background Screening and Safety
             </h2>
             <p className="text-justify">
@@ -95,7 +95,7 @@ const TermsAndConditions: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-teal-600 dark:text-teal-500">
+            <h2 className="text-lg font-semibold text-blue-600 dark:text-blue-400">
               5. Profile Suspension and Deactivation
             </h2>
             <p className="mb-2">
@@ -122,7 +122,7 @@ const TermsAndConditions: React.FC = () => {
         <div className="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 flex justify-end">
           <button
             onClick={() => navigate(-1)}
-            className="bg-teal-600 hover:bg-teal-700 dark:bg-teal-500 dark:hover:bg-teal-600 text-white text-sm font-medium py-2 px-5 rounded-md transition-colors duration-150 shadow-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2 dark:focus:ring-offset-slate-950"
+            className="bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white text-sm font-medium py-2 px-5 rounded-md transition-colors duration-150 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 dark:focus:ring-offset-slate-950"
           >
             I Understand, Go Back
           </button>

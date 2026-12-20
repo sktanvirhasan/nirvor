@@ -180,7 +180,7 @@ export function UserRegistrationForm() {
                 <Field>
                   <Button
                     type="submit"
-                    className="bg-teal-900 text-white hover:bg-teal-700 dark:bg-teal-700 dark:hover:bg-teal-600 font-serif text-md w-full transition-colors"
+                    className="bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 font-serif text-md w-full transition-colors"
                     disabled={isLoading}
                   >
                     {isLoading ? "Loading..." : "Continue"}
@@ -191,7 +191,7 @@ export function UserRegistrationForm() {
                   {"Already have an account? "}
                   <Link
                     to="/login"
-                    className="text-teal-900 dark:text-teal-400 dark:hover:text-teal-300 hover:text-teal-700 hover:underline text-md font-serif no-underline cursor-pointer transition-colors"
+                    className="text-blue-600 dark:text-blue-400 dark:hover:text-blue-300 hover:text-blue-700 hover:underline text-md font-serif no-underline cursor-pointer transition-colors"
                   >
                     Log In
                   </Link>

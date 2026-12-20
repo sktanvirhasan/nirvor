@@ -89,7 +89,7 @@ export default function LoginForm() {
                       type="button"
                       onClick={() => setRole(Role.USER)}
                       className={`flex items-center justify-center gap-2 py-2 text-sm font-medium rounded-md transition-all duration-200 ${role === Role.USER
-                        ? "bg-white dark:bg-zinc-950 text-teal-900 dark:text-teal-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
+                        ? "bg-white dark:bg-zinc-950 text-blue-600 dark:text-blue-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
                         : "text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200"
                         }`}
                     >
@@ -100,7 +100,7 @@ export default function LoginForm() {
                       type="button"
                       onClick={() => setRole(Role.SERVICE_PROVIDER)}
                       className={`flex items-center justify-center gap-2 py-2 text-sm font-medium rounded-md transition-all duration-200 ${role === Role.SERVICE_PROVIDER
-                        ? "bg-white dark:bg-zinc-950 text-teal-900 dark:text-teal-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
+                        ? "bg-white dark:bg-zinc-950 text-blue-600 dark:text-blue-400 shadow-sm ring-1 ring-gray-200 dark:ring-zinc-700"
                         : "text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200"
                         }`}
                     >
@@ -134,7 +134,7 @@ export default function LoginForm() {
                     <FieldLabel htmlFor="password">Password</FieldLabel>
                     <Link
                       to="/forgot-password"
-                      className="text-teal-900 dark:text-teal-400 hover:text-teal-700 dark:hover:text-teal-300 ml-auto text-sm underline-offset-2 hover:underline font-serif transition-colors"
+                      className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 ml-auto text-sm underline-offset-2 hover:underline font-serif transition-colors"
                     >
                       Forgot your password?
                     </Link>
@@ -171,7 +171,7 @@ export default function LoginForm() {
                 <Field>
                   <Button
                     type="submit"
-                    className="bg-teal-900 text-white hover:bg-teal-700 font-serif text-md w-full"
+                    className="bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 font-serif text-md w-full transition-colors"
                     disabled={loading}
                   >
                     {loading ? "Logging In..." : "Log In"}
@@ -183,7 +183,7 @@ export default function LoginForm() {
                 <div className="text-center font-serif text-md">
                   {"Don't have an account? "}
                   <SignUpRolePopup>
-                    <span className="text-teal-900 dark:text-teal-400 hover:text-teal-700 dark:hover:text-teal-300 hover:underline text-md font-serif no-underline cursor-pointer transition-colors">
+                    <span className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 hover:underline text-md font-serif no-underline cursor-pointer transition-colors">
                       Sign up
                     </span>
                   </SignUpRolePopup>
