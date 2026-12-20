@@ -61,16 +61,8 @@ const showErrorToast = (message: string) => {
 };
 
 const allServices = [
-  {
+   {
     id: 1,
-    name: "Professional Driver",
-    desc: "Safe & licensed drivers",
-    icon: <Car size={24} />,
-    color: "text-blue-600 dark:text-blue-400",
-    bgColor: "bg-blue-100 dark:bg-blue-900/30",
-  },
-  {
-    id: 2,
     name: "Trusted Home Maid",
     desc: "Trained domestic help",
     icon: <Home size={24} />,
@@ -78,12 +70,20 @@ const allServices = [
     bgColor: "bg-emerald-100 dark:bg-emerald-900/30",
   },
   {
-    id: 3,
+    id: 2,
     name: "Security Guard",
     desc: "24/7 vigilant protection",
     icon: <Shield size={24} />,
     color: "text-slate-700 dark:text-slate-300",
     bgColor: "bg-slate-200 dark:bg-slate-800",
+  },
+  {
+    id: 3,
+    name: "Professional Driver",
+    desc: "Safe & licensed drivers",
+    icon: <Car size={24} />,
+    color: "text-blue-600 dark:text-blue-400",
+    bgColor: "bg-blue-100 dark:bg-blue-900/30",
   }
 ];
 const ActiveJobCard = ({ item, index, variant, cancellingId, onCancelClick }: any) => {

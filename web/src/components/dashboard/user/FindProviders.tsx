@@ -125,6 +125,47 @@ export default function FindProviders() {
     return [Number(jobData?.latitude) || 23.8103, Number(jobData?.longitude) || 90.4125];
   }, [jobData]);
 
+  const providerMarkers = useMemo(() => {
+    const validProviders = providers.filter((p) => p.latitude && p.longitude);
+    const groups = new Map<string, ProviderData[]>();
+
+    for (const p of validProviders) {
+      const key = `${Number(p.latitude).toFixed(6)},${Number(p.longitude).toFixed(6)}`;
+      const list = groups.get(key) || [];
+      list.push(p);
+      groups.set(key, list);
+    }
+
+    const result: Array<{ provider: ProviderData; position: [number, number] }> = [];
+
+    for (const group of groups.values()) {
+      const baseLat = Number(group[0].latitude);
+      const baseLng = Number(group[0].longitude);
+      const matchesUser =
+        Math.abs(baseLat - userLocation[0]) < 1e-6 && Math.abs(baseLng - userLocation[1]) < 1e-6;
+
+      if (group.length === 1 && !matchesUser) {
+        result.push({ provider: group[0], position: [baseLat, baseLng] });
+        continue;
+      }
+
+      const cosLat = Math.cos((baseLat * Math.PI) / 180) || 1;
+      group.forEach((provider, idx) => {
+        const ring = Math.floor(idx / 8);
+        const posInRing = idx % 8;
+        const countInRing = Math.min(8, group.length - ring * 8);
+        const angle = (2 * Math.PI * posInRing) / countInRing + ring * 0.4;
+        // ~11m per 0.0001 deg so co-located pins fan out visibly around the base point
+        const radius = 0.0001 * (1 + ring * 0.7);
+        const lat = baseLat + radius * Math.cos(angle);
+        const lng = baseLng + (radius * Math.sin(angle)) / cosLat;
+        result.push({ provider, position: [lat, lng] });
+      });
+    }
+
+    return result;
+  }, [providers, userLocation]);
+
   if (!jobData) return null;
 
   const handleBookExpert = async (providerId: string) => {
@@ -204,27 +245,16 @@ export default function FindProviders() {
             </Marker>
 
             {!isLoading &&
-              providers.map((provider) => {
-                if (!provider.latitude || !provider.longitude) return null;
-
-                const pLat = Number(provider.latitude);
-                const pLng = Number(provider.longitude);
-                const isSameLocation = pLat === userLocation[0] && pLng === userLocation[1];
-
-                const displayLat = isSameLocation ? pLat + 0.0001 : pLat;
-                const displayLng = isSameLocation ? pLng + 0.0001 : pLng;
-
-                return (
-                  <Marker key={provider.provider_id} position={[displayLat, displayLng]} icon={providerIcon}>
-                    <Popup>
-                      <div className="font-bold text-sm">{provider.name}</div>
-                      <div className="text-xs text-blue-600 font-bold mt-1">
-                        Charge: ৳{provider.min_charge > 0 ? provider.min_charge : "Negotiable"}
-                      </div>
-                    </Popup>
-                  </Marker>
-                );
-              })}
+              providerMarkers.map(({ provider, position }) => (
+                <Marker key={provider.provider_id} position={position} icon={providerIcon}>
+                  <Popup>
+                    <div className="font-bold text-sm">{provider.name}</div>
+                    <div className="text-xs text-blue-600 font-bold mt-1">
+                      Charge: ৳{provider.min_charge > 0 ? provider.min_charge : "Negotiable"}
+                    </div>
+                  </Popup>
+                </Marker>
+              ))}
           </MapContainer>
         </div>
 
