@@ -23,8 +23,8 @@ interface JobState {
   fetchProviderDashboard: () => Promise<void>;
 }
 
-const JOBDATA_KEY = "fixora.jobData";
-const REQUESTED_PROVIDERS_KEY = "fixora.requestedProviders";
+const JOBDATA_KEY = "nirvor.jobData";
+const REQUESTED_PROVIDERS_KEY = "nirvor.requestedProviders";
 
 const loadJobData = (): JobSearchPayload | null => {
   try {

@@ -83,7 +83,7 @@ export default function AdminDashboard() {
           <div>
             <h1 className="text-3xl font-bold text-slate-900 dark:text-white tracking-tight mb-2">Admin Portal</h1>
             <p className="text-slate-500 dark:text-zinc-400 text-sm md:text-base">
-              Here is what's happening across the Fixora platform today.
+              Here is what's happening across the Nirvor platform today.
             </p>
           </div>
 

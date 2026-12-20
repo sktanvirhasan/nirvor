@@ -48,11 +48,11 @@ export default function AdminNavbar() {
             onClick={() => handleNavigation("/admin/dashboard")}
           >
             <img
-              src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/Logo.webp"
-              alt="Fixora"
+              src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/Nirvor_Logo.webp"
+              alt="Nirvor"
               className="h-10 w-auto object-contain"
             />
-            <span className="text-3xl font-bold italic tracking-tight bg-gradient-to-r from-slate-900 to-slate-700 dark:from-white dark:to-slate-300 bg-clip-text text-transparent">Fixora Admin</span>
+            <span className="text-3xl font-bold italic tracking-tight bg-gradient-to-r from-slate-900 to-slate-700 dark:from-white dark:to-slate-300 bg-clip-text text-transparent">Nirvor Admin</span>
           </div>
 
           <div className="flex items-center gap-x-2 md:gap-x-4">

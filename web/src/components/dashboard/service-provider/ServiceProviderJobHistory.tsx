@@ -1,4 +1,4 @@
-﻿import { useMemo, useEffect, useState } from "react";
+import { useMemo, useEffect, useState } from "react";
 import { useJobStore } from "@/store/JobStore";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -75,16 +75,16 @@ export default function ProviderJobHistoryPage() {
           </div>
         </div>
 
-        <div className="mb-6 bg-white dark:bg-[#111118] rounded-2xl p-5 border border-slate-100 dark:border-white/5 shadow-sm">
+        <div className="mb-6 bg-white dark:bg-zinc-900/50 rounded-2xl p-5 border border-slate-100 dark:border-zinc-800/80 shadow-sm">
           <h3 className="font-bold text-sm text-slate-800 dark:text-slate-100 tracking-wide mb-4">Overview</h3>
           <div className="grid grid-cols-2 gap-4">
-            <div className="bg-rose-50/50 dark:bg-rose-500/8 p-5 rounded-2xl border border-rose-100 dark:border-rose-500/15 flex flex-col items-center">
+            <div className="bg-rose-50/50 dark:bg-rose-950/10 p-5 rounded-2xl border border-rose-100 dark:border-rose-950/30 flex flex-col items-center">
               <XCircle size={20} className="text-rose-500 mb-1" />
               <span className="text-2xl font-bold text-slate-800 dark:text-slate-100">{counts.cancelled}</span>
               <span className="text-xs text-slate-500 font-medium mt-0.5">Cancelled</span>
             </div>
-            <div className="bg-emerald-50/50 dark:bg-emerald-500/8 p-5 rounded-2xl border border-emerald-100 dark:border-emerald-500/15 flex flex-col items-center">
-              <CheckCircle2 size={20} className="text-emerald-600 dark:text-emerald-400 mb-1" />
+            <div className="bg-emerald-50/50 dark:bg-emerald-950/10 p-5 rounded-2xl border border-emerald-100 dark:border-emerald-950/30 flex flex-col items-center">
+              <CheckCircle2 size={20} className="text-emerald-600 mb-1" />
               <span className="text-2xl font-bold text-slate-800 dark:text-slate-100">{counts.completed}</span>
               <span className="text-xs text-slate-500 font-medium mt-0.5">Done</span>
             </div>

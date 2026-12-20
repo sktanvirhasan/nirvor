@@ -442,24 +442,24 @@ export default function ProviderDashboard() {
             <div className="flex-1 grid grid-cols-2 gap-4">
               <div className="bg-slate-50 dark:bg-black border border-slate-200 dark:border-zinc-800/80 rounded-2xl p-4 flex flex-col justify-center relative overflow-hidden group">
                 <div className="absolute top-0 right-0 w-16 h-16 bg-orange-500/10 rounded-full blur-2xl transition-all group-hover:bg-orange-500/20"></div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center justify-center gap-2 mb-2">
                   <div className="bg-orange-100 dark:bg-orange-500/20 p-1.5 rounded-lg text-orange-600 dark:text-orange-400 border border-orange-200 dark:border-orange-500/30">
                     <Clock size={14} />
                   </div>
                   <span className="text-xs text-slate-500 dark:text-zinc-400 font-bold uppercase tracking-wider">Pending</span>
                 </div>
-                <span className="text-3xl font-black text-slate-900 dark:text-white">{requests.length}</span>
+                <span className="text-3xl font-black text-slate-900 dark:text-white text-center">{requests.length}</span>
               </div>
 
               <div className="bg-slate-50 dark:bg-black border border-slate-200 dark:border-zinc-800/80 rounded-2xl p-4 flex flex-col justify-center relative overflow-hidden group">
                 <div className="absolute top-0 right-0 w-16 h-16 bg-emerald-500/10 rounded-full blur-2xl transition-all group-hover:bg-emerald-500/20"></div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center justify-center gap-2 mb-2">
                   <div className="bg-emerald-100 dark:bg-emerald-500/20 p-1.5 rounded-lg text-emerald-600 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-500/30">
                     <CheckCircle2 size={14} />
                   </div>
                   <span className="text-xs text-slate-500 dark:text-zinc-400 font-bold uppercase tracking-wider">Done</span>
                 </div>
-                <span className="text-3xl font-black text-slate-900 dark:text-white">{doneCount}</span>
+                <span className="text-3xl font-black text-slate-900 dark:text-white text-center">{doneCount}</span>
               </div>
             </div>
           </div>

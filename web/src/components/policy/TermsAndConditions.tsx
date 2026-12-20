@@ -16,7 +16,7 @@ const TermsAndConditions: React.FC = () => {
 
         <div className="space-y-8 text-sm md:text-base leading-relaxed">
           <p className="text-justify">
-            Welcome to Fixora. Please read these Terms and Conditions carefully before completing your registration as a
+            Welcome to Nirvor. Please read these Terms and Conditions carefully before completing your registration as a
             Service Provider. By signing up and checking the agreement box, you confirm that you accept and agree to
             comply with all the policies stated below.
           </p>
@@ -26,7 +26,7 @@ const TermsAndConditions: React.FC = () => {
               1. Eligibility and Registration Requirements
             </h2>
             <p>
-              To register and operate as a verified service provider on the Fixora platform, you must meet the following
+              To register and operate as a verified service provider on the Nirvor platform, you must meet the following
               baseline criteria:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-justify">
@@ -75,7 +75,7 @@ const TermsAndConditions: React.FC = () => {
           <section className="space-y-3">
             <h2 className="text-lg font-semibold text-blue-600 dark:text-blue-400">3. Platform Commission and Fees</h2>
             <p className="text-justify">
-              Fixora operates on a percentage-based commission system. A standard platform fee (ranging from 10% to 15%)
+              Nirvor operates on a percentage-based commission system. A standard platform fee (ranging from 10% to 15%)
               will be automatically deducted upon the successful completion and payment of every individual service
               order. Detailed withdrawal thresholds, settlement times, and ledger balances will be visible transparently
               inside your provider dashboard.
@@ -87,7 +87,7 @@ const TermsAndConditions: React.FC = () => {
               4. Background Screening and Safety
             </h2>
             <p className="text-justify">
-              To keep the platform secure, Fixora's internal safety team runs standard automated and physical
+              To keep the platform secure, Nirvor's internal safety team runs standard automated and physical
               verification checks on your NID, address details, and trade background. Your profile will remain in a
               pending state and will not receive real-time job requests until this screening process is fully verified
               and cleared.
@@ -99,7 +99,7 @@ const TermsAndConditions: React.FC = () => {
               5. Profile Suspension and Deactivation
             </h2>
             <p className="mb-2">
-              Fixora reserves the absolute right to temporarily suspend or permanently terminate your access to the
+              Nirvor reserves the absolute right to temporarily suspend or permanently terminate your access to the
               platform under the following conditions:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-justify">
@@ -108,7 +108,7 @@ const TermsAndConditions: React.FC = () => {
                 valid excuse.
               </li>
               <li>
-                Attempting to bypass the Fixora payment gateway to deal with customers directly via personal contact
+                Attempting to bypass the Nirvor payment gateway to deal with customers directly via personal contact
                 details discovered on the platform.
               </li>
               <li>

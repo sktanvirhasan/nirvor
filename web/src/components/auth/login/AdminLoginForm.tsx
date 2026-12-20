@@ -46,8 +46,8 @@ export function AdminLoginForm() {
               <FieldGroup>
                 <div className="flex flex-col items-center mb-6">
                   <img
-                    src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/LogoLogin.webp"
-                    alt="Fixora Logo"
+                    src="https://iymhlvwihwmotvteltsu.supabase.co/storage/v1/object/public/images/Nirvor_with_logo1.webp"
+                    alt="Nirvor Logo"
                     className="h-20 w-auto transition-all duration-300 dark:bg-white dark:p-2 dark:rounded-xl dark:shadow-sm"
                   />
                   <h2 className="mt-4 text-2xl font-semibold text-gray-800 dark:text-gray-100 font-serif">
@@ -60,7 +60,7 @@ export function AdminLoginForm() {
                   <Input
                     id="email"
                     type="email"
-                    placeholder="admin@fixora.com"
+                    placeholder="admin@nirvor.com"
                     required
                     disabled={loading}
                     value={email}

@@ -29,8 +29,8 @@ const userIcon = new L.Icon({
   popupAnchor: [1, -34],
 });
 
-const TEMP_KEY = "fixora.requestedProviders:temp";
-const requestedKey = (jobId?: string) => (jobId ? `fixora.requestedProviders:${jobId}` : TEMP_KEY);
+const TEMP_KEY = "nirvor.requestedProviders:temp";
+const requestedKey = (jobId?: string) => (jobId ? `nirvor.requestedProviders:${jobId}` : TEMP_KEY);
 
 const readList = (key: string): string[] => {
   try {
